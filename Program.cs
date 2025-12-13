@@ -1,10 +1,22 @@
-﻿namespace WorkingWithEFCore
+﻿
+//namespace WorkingWithEFCore;
+
+/// <summary>Main entry point for the Regex Tester application</summary>
+/// <remarks>
+/// <para>Author: Eddie C.</para>
+/// <para>Version: 2.0</para>
+/// <para>Since: 2025-12-02</para>
+/// </remarks>
+partial class Program
 {
-    internal class Program
+    public static void Main(string[] args)
     {
-        static void Main(string[] args)
-        {
-            Console.WriteLine("Hello, World!");
-        }
+        WriteLine("test");
+        //ConfigureC
+        ConfigureConsole();
+        //QueryingCategories();
+
+        //FilteredIncludes();
+        QueryingProducts();
     }
 }

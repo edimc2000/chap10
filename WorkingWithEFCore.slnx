@@ -1,3 +1,6 @@
 <Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="NorthwindDb.cs" />
+  </Folder>
   <Project Path="WorkingWithEFCore.csproj" />
 </Solution>
